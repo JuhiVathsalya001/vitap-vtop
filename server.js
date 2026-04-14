@@ -8,6 +8,8 @@ app.use(express.json());
 
 connectDB();
 
+app.use("/api/auth",require("./routes/route"));
+
 app.get("/",(req,res)=>{
     res.send("API is running");
 });
