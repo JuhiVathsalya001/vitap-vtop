@@ -1,5 +1,6 @@
-const User = require("../models/user"); 
+const User = require("../../models/user"); 
 const bcrypt=require("bcrypt");
+const jwt=require("jsonwebtoken");
 
 exports.register = async (req, res) => {
     try {
@@ -37,12 +38,20 @@ exports.login = async (req, res) => {
         if (!user) {
             return res.json({ success: false, message: "user not found" });
         }
-        const iaMatch=await bcrypt.compare(password,user.password);
-        if (user.password === password) {
-            return res.json({ success: true, message: "Login Successful" });
-        } else {
+        const isMatch=await bcrypt.compare(password,user.password);
+        if (!isMatch) {
             return res.json({ success: false, message: "Invalid password" });
-        }
+        } 
+        const token=jwt.sign(
+            {id:user._id,username:user.username},
+            "secretkey",
+            {expiresIn:"1h"}
+        );
+        res.json({
+            success:true,
+            message:"Login Successful",
+            token
+        });
 
     } catch (error) {
         console.error(error);
