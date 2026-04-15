@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Register</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <%- include("partials/header") %>
+
+    <div class="login-container">
+
+        <div class="login-box">
+            <h2>Register</h2>
+
+            <form onsubmit="register(event)">
+                <div class="input-group">
+                    <input type="text" id="username" placeholder="Username" required>
+                </div>
+
+                <div class="input-group">
+                    <input type="email" id="email" placeholder="Email" required>
+                </div>
+
+                <div class="input-group">
+                    <input type="password" id="password" placeholder="Password" required>
+                </div>
+
+                <div class="login-btn">
+                    <button type="submit">Register</button>
+                </div>
+            </form>
+
+            <div class="home-link">
+                <a href="/login">Already have account? Login</a>
+            </div>
+        </div>
+
+    </div>
+
+    <%- include("partials/footer") %>
+
+    <script src="/js/register.js"></script>
+
+</body>
+</html>
