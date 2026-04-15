@@ -1,7 +1,6 @@
 const mongoose = require('mongoose');
 
 const userSchema = new mongoose.Schema({
-    // 🔐 AUTH
     username: {
         type: String,
         required: true,
@@ -18,7 +17,6 @@ const userSchema = new mongoose.Schema({
         required: true
     },
 
-    // 👤 PERSONAL INFO
     personalInfo: {
         fullName: {
             type: String,
@@ -37,7 +35,7 @@ const userSchema = new mongoose.Schema({
         }
     },
 
-    // 🎓 STUDENT INFO
+    
     studentInfo: {
         regNo: {
             type: String,
@@ -52,7 +50,6 @@ const userSchema = new mongoose.Schema({
         }
     },
 
-    // 👪 PARENT INFO
     parentInfo: {
         fatherName: {
             type: String,
@@ -68,7 +65,7 @@ const userSchema = new mongoose.Schema({
         }
     },
 
-    // 🔐 CREDENTIALS (FIXED)
+
     credentials: {
         wifiId: {
             type: String,
@@ -84,7 +81,6 @@ const userSchema = new mongoose.Schema({
         }
     },
 
-    // 📤 ASSIGNMENTS
     assignments: [
         {
             fileUrl: {
@@ -97,14 +93,14 @@ const userSchema = new mongoose.Schema({
         }
     ],
 
-    // 📊 OPTIONAL (VERY USEFUL)
+    
     profileCompleted: {
         type: Boolean,
         default: false
     }
 
 }, {
-    timestamps: true // ✅ adds createdAt & updatedAt
+    timestamps: true 
 });
 
 module.exports = mongoose.model('User', userSchema);

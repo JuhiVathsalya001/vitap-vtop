@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <title>VTOP Login</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
@@ -17,12 +18,13 @@
             <form onsubmit="login(event)">
                 <div class="input-group">
                     <input type="text" id="username" placeholder="Username" required>
-                    <span class="icon">👤</span>
+                    <i class="fa-solid fa-user"></i>
+                    
                 </div>
 
                 <div class="input-group">
                     <input type="password" id="password" placeholder="Password" required>
-                    <span class="icon">👁️</span>
+                    <i class="fa-solid fa-eye" onclick="togglePassword()"></i>
                 </div>
 
                 <div class="login-btn">
@@ -34,7 +36,6 @@
                 <a href="#">Forgot Password</a><br>
                 <a href="#">Forgot LoginId</a><br><br>
 
-                <!-- ✅ NEW -->
                 <a href="/register">New User? Register</a>
             </div>
 

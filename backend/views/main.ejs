@@ -3,24 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <title>Main Dashboard</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.min.js" integrity="sha512-nKXmKvJyiGQy343jatQlzDprflyB5c+tKCzGP3Uq67v+lmzfnZUi/ZT+fc6ITZfSC5HhaBKUIvr/nTLCV+7F+Q==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
   <link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
 
-<!-- 🔵 TOP NAVBAR -->
 <div class="navbar">
   <div class="logo">VIT-AP</div>
 
   <div class="nav-right">
     <span id="username"></span>
-    <button onclick="logout()">Logout</button>
+    <button onclick="logout()" class="cancel"> Logout</button>
   </div>
 </div>
 
-<!-- 🟢 MAIN CONTAINER -->
+
 <div class="container">
 
-  <!-- 🟡 SIDEBAR -->
+
   <div class="sidebar">
 
     <div class="menu-item" onclick="toggleDropdown('profileMenu')">
@@ -48,11 +48,9 @@
 
   </div>
 
-  <!-- 🔵 CONTENT -->
   <div class="content">
-    <h2>Dashboard</h2>
+    <h2></h2>
 
-    <!-- dynamic content -->
     <div id="main-content"></div>
   </div>
 

@@ -21,7 +21,6 @@ async function login(event) {
     if (data.success) {
       localStorage.setItem("token", data.token);
 
-      // ✅ redirect after login
       window.location.href = "/main";
     } else {
       alert(data.message);

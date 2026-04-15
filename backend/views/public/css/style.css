@@ -4,13 +4,13 @@ body {
     background: #f2f2f2;
 }
 
-/* Container */
+
 .container {
     width: 90%;
     margin: auto;
 }
 
-/* HEADER */
+
 .topbar {
     background: linear-gradient(to right, #2f6ea3, #3f86c6);
     padding: 12px 0;
@@ -37,7 +37,6 @@ body {
     font-size: 18px;
 }
 
-/* HERO */
 .hero {
     text-align: center;
     padding: 30px 20px 10px;
@@ -54,7 +53,6 @@ body {
     margin: auto;
 }
 
-/* CARDS */
 .cards {
     display: flex;
     justify-content: space-between;
@@ -90,13 +88,13 @@ body {
     cursor: pointer;
 }
 
-/* top borders like original */
+
 .student { border-top: 4px solid #2f6ea3; }
 .employee { border-top: 4px solid #f0ad4e; }
 .parent { border-top: 4px solid #5cb85c; }
 .alumni { border-top: 4px solid #5bc0de; }
 
-/* CONTENT */
+
 .content {
     display: flex;
     gap: 20px;
@@ -123,7 +121,7 @@ body {
     margin-bottom: 8px;
 }
 
-/* SPOTLIGHT */
+
 .spot-header {
     display: flex;
     justify-content: space-between;
@@ -142,26 +140,27 @@ body {
     border-left: 4px solid red;
 }
 
-/* FOOTER */
 .footer {
     margin-top: 30px;
     background: #2f6ea3;
     color: white;
     text-align: center;
     padding: 10px;
+    
 }
 
-/* LOGIN PAGE */
+
 
 .login-container {
     display: flex;
     justify-content: center;
     align-items: center;
     height: 70vh;
+    
 }
 
 .login-box {
-    width: 420px;
+    width: 500px;
     background: #eaeaea;
     border-radius: 5px;
     box-shadow: 0 2px 6px rgba(0,0,0,0.2);
@@ -169,7 +168,7 @@ body {
     border-top: 3px solid #2f6ea3;
 }
 
-/* Title */
+
 .login-box h2 {
     margin: 0;
     padding: 15px;
@@ -177,35 +176,38 @@ body {
     border-bottom: 1px solid #ccc;
 }
 
-/* Form */
+
 .login-box form {
     padding: 20px;
 }
 
-/* Inputs */
+
 .input-group {
-    position: relative;
-    margin-bottom: 15px;
+  position: relative;
+  margin-bottom: 20px;
 }
+
 
 .input-group input {
-    width: 100%;
-    padding: 10px;
-    padding-right: 40px;
-    border: 1px solid #bbb;
-    border-radius: 3px;
-    outline: none;
-    background: #dfe6ef;
+  width: 85%;
+  padding: 10px 40px; 
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
 }
 
-.input-group .icon {
-    position: absolute;
-    right: 10px;
-    top: 50%;
-    transform: translateY(-50%);
+
+.input-group i {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #2f6ea3;
 }
 
-/* Button */
+
+
 .login-btn {
     text-align: right;
 }
@@ -219,7 +221,7 @@ body {
     cursor: pointer;
 }
 
-/* Links */
+
 .login-links {
     padding: 0 20px 10px;
 }
@@ -234,7 +236,6 @@ body {
     text-decoration: underline;
 }
 
-/* Home link */
 .home-link {
     text-align: right;
     padding: 10px 20px;
@@ -274,12 +275,12 @@ body {
   align-items: center;
 }
 
-/* LAYOUT */
+
 .container {
   display: flex;
 }
 
-/* SIDEBAR */
+
 .sidebar {
   width: 220px;
   background: white;
@@ -299,7 +300,6 @@ body {
   background: #ddd;
 }
 
-/* DROPDOWN */
 .dropdown {
   display: none;
   padding-left: 15px;
@@ -310,9 +310,71 @@ body {
   cursor: pointer;
 }
 
-/* CONTENT */
+
 .content {
   flex: 1;
   padding: 20px;
   margin-left: 220px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: white;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+
+th {
+  background: #2c6fb7;
+  color: white;
+  padding: 12px;
+  text-align: left;
+  font-weight: 500;
+  width: 350px;
+}
+
+
+td {
+  padding: 12px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+
+tr:hover {
+  background: #f3f7ff;
+}
+
+tr:nth-child(even) {
+  background: #f9fbff;
+}
+
+button {
+  background: #2c6fb7;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #1d4f91;
+  transform: translateY(-1px);
+}
+
+button.cancel {
+  background: #9ca3af;
+}
+
+button.cancel:hover {
+  background: #6b7280;
+}
+
+.edit-btn {
+  margin-bottom: 10px;
 }

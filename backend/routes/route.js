@@ -11,7 +11,8 @@ const {
     updateParentInfo,
     uploadAssignment,
     changePassword,
-    getFullProfile
+    getFullProfile,
+    upload
 } = require("../controllers/controller");
 
 const auth = require("../middleware/auth");
@@ -26,7 +27,7 @@ router.post("/parent", auth, updateParentInfo);
 router.get("/credentials", auth, getCredentials);
 router.post("/credentials", auth, updateCredentials);
 
-router.post("/upload", auth, uploadAssignment);
+router.post("/upload", auth, upload.single("assignment"), uploadAssignment);
 
 router.post("/change-password", auth, changePassword);
 
