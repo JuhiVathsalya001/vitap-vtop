@@ -8,7 +8,7 @@ module.exports = function (req, res, next) {
   }
 
   try {
-    const token = header.split(" ")[1]; // ✅ FIX HERE
+    const token = header.split(" ")[1]; 
 
     const decoded = jwt.verify(token, "secretkey");
     req.user = decoded;
